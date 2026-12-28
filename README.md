@@ -18,6 +18,7 @@ Francisco Antonio Tapias, desde Málaga. Llevo con ordenadores desde 1984. Admin
 - [Pacto](https://github.com/FreeMEM/pacto): un lenguaje que escribe una IA y revisa una persona. Cada función declara lo que toca, y si hace otra cosa no compila. Es experimental y se puede [probar en el navegador](https://freemem.github.io/pacto/).
 - [PactoCode](https://github.com/FreeMEM/pactocode): para entender un programa sin leer su código. Enseña sus piezas en un mapa, qué se rompe si cambias una y qué está esperando tu decisión.
 - [Chipnotik](https://github.com/FreeMEM/chipnotik): un reproductor para la música de los ordenadores de 8 y 16 bits: Amiga, Commodore 64, Spectrum, Atari ST, MSX y más. Está escrito en Pacto, chips de sonido incluidos. Para Linux.
+- [Retinotik](https://github.com/FreeMEM/retinotik): un reproductor de vídeo, también escrito en Pacto, con FFmpeg y libass por debajo. Pone dos subtítulos a la vez y se acuerda de por dónde ibas en cada vídeo. Para Linux.
 
 ## Para el Amiga
 
@@ -48,6 +49,7 @@ Francisco Antonio Tapias, from Málaga, Spain. I have been around computers sinc
 - [Pacto](https://github.com/FreeMEM/pacto): a language written by an AI and reviewed by a person. Each function declares what it touches, and if it does anything else it does not compile. It is experimental, and you can [try it in your browser](https://freemem.github.io/pacto/).
 - [PactoCode](https://github.com/FreeMEM/pactocode): understand a program without reading its code. It shows the pieces on a map, what breaks if you change one, and what is waiting for your decision.
 - [Chipnotik](https://github.com/FreeMEM/chipnotik): a player for the music of 8 and 16-bit computers: Amiga, Commodore 64, Spectrum, Atari ST, MSX and more. Written in Pacto, sound chips included. For Linux.
+- [Retinotik](https://github.com/FreeMEM/retinotik): a video player, also written in Pacto, with FFmpeg and libass underneath. It shows two subtitles at once and remembers where you left each video. For Linux.
 
 ### For the Amiga
 
