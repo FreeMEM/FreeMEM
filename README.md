@@ -1,6 +1,6 @@
 # FreeMEM
 
-*Español | [English](#english)*
+*Español | [English](#user-content-english)*
 
 Francisco Antonio Tapias, desde Málaga. Llevo con ordenadores desde 1984. Administro sistemas y programo: un sistema operativo, lenguajes, herramientas para programadores y webs. También programas nuevos para el Amiga. Sí, a estas alturas.
 
