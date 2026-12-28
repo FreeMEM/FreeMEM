@@ -1,5 +1,7 @@
 # FreeMEM
 
+*Español | [English](#english)*
+
 Francisco Antonio Tapias, desde Málaga. Llevo con ordenadores desde 1984. Administro sistemas y programo: un sistema operativo, lenguajes, herramientas para programadores y webs. También programas nuevos para el Amiga. Sí, a estas alturas.
 
 <p>
@@ -32,4 +34,31 @@ En 1998 monté la RadyKal Party en Granada y todavía no se me ha pasado. Echo u
 
 De todo esto escribo en [freemem.space](https://freemem.space).
 
-*Hi! I build an operating system, programming languages and developer tools, and I still write new software for the Commodore Amiga.*
+---
+
+## English
+
+Francisco Antonio Tapias, from Málaga, Spain. I have been around computers since 1984. I run systems and I write software: an operating system, programming languages, developer tools and websites. And new programs for the Amiga. Yes, still.
+
+### Systems, languages and tools
+
+- [DashOS](https://github.com/FreeMEM/dashos/blob/HEAD/README.en.md) [![DashOS stars](https://img.shields.io/github/stars/FreeMEM/dashos?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/dashos): an operating system with its own kernel in Rust, for the Raspberry Pi and the PC. Its own programs, Linux ones and Amiga ones share the same desktop. It is in development and already boots on a Raspberry Pi 5.
+- [RelevoJIT](https://github.com/FreeMEM/RelevoJIT): runs code for Motorola's 68000 family on a PC, translating it on the fly. Written in Rust. DashOS uses it on the PC to run Amiga programs.
+- [Pacto](https://github.com/FreeMEM/pacto): a language written by an AI and reviewed by a person. Each function declares what it touches, and if it does anything else it does not compile. It is experimental, and you can [try it in your browser](https://freemem.github.io/pacto/).
+- [PactoCode](https://github.com/FreeMEM/pactocode): understand a program without reading its code. It shows the pieces on a map, what breaks if you change one, and what is waiting for your decision.
+
+### For the Amiga
+
+Almost all of it is written in Dash, a language I made myself.
+
+- [Dash](https://dash.freemem.space/en/) [![Dash stars](https://img.shields.io/github/stars/FreeMEM/dash?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/dash): the language and its compiler. The same program builds for Amiga, Linux, Windows and DashOS.
+- [Tachyon](https://tachyon.freemem.space/en/) [![Tachyon stars](https://img.shields.io/github/stars/FreeMEM/tachyon?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/tachyon): a web browser. It also runs on Linux and Windows.
+- [Forja](https://forja.freemem.space/en/) [![Forja stars](https://img.shields.io/github/stars/FreeMEM/forja?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/forja): for programming in Dash without leaving the Amiga.
+- [Trasfondo](https://trasfondo.freemem.space/en/) [![Trasfondo stars](https://img.shields.io/github/stars/FreeMEM/trasfondo?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/trasfondo): a system monitor painted on the Workbench backdrop.
+- [Hangar](https://hangar.freemem.space) [![Hangar stars](https://img.shields.io/github/stars/FreeMEM/hangar?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/hangar): finds, installs and updates Amiga software.
+
+### For demoparties
+
+In 1998 I put on the RadyKal Party in Granada, and I still haven't got over it. I lend a hand at Posadas Party and Capacitor Party, and out of that came [DPMS](https://github.com/FreeMEM/DPMS) [![DPMS stars](https://img.shields.io/github/stars/FreeMEM/DPMS?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/DPMS), a program to run the compos, the voting and the live show.
+
+I write about all this at [freemem.space](https://freemem.space), in Spanish.
