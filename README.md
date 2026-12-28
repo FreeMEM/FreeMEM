@@ -17,6 +17,7 @@ Francisco Antonio Tapias, desde Málaga. Llevo con ordenadores desde 1984. Admin
 - [RelevoJIT](https://github.com/FreeMEM/RelevoJIT): ejecuta en un PC código de los procesadores 68000 de Motorola, traduciéndolo sobre la marcha. En Rust. Es el motor que usa DashOS en PC para los programas de Amiga.
 - [Pacto](https://github.com/FreeMEM/pacto): un lenguaje que escribe una IA y revisa una persona. Cada función declara lo que toca, y si hace otra cosa no compila. Es experimental y se puede [probar en el navegador](https://freemem.github.io/pacto/).
 - [PactoCode](https://github.com/FreeMEM/pactocode): para entender un programa sin leer su código. Enseña sus piezas en un mapa, qué se rompe si cambias una y qué está esperando tu decisión.
+- [Chipnotik](https://github.com/FreeMEM/chipnotik): un reproductor para la música de los ordenadores de 8 y 16 bits: Amiga, Commodore 64, Spectrum, Atari ST, MSX y más. Está escrito en Pacto, chips de sonido incluidos. Para Linux.
 
 ## Para el Amiga
 
@@ -46,6 +47,7 @@ Francisco Antonio Tapias, from Málaga, Spain. I have been around computers sinc
 - [RelevoJIT](https://github.com/FreeMEM/RelevoJIT): runs code for Motorola's 68000 family on a PC, translating it on the fly. Written in Rust. DashOS uses it on the PC to run Amiga programs.
 - [Pacto](https://github.com/FreeMEM/pacto): a language written by an AI and reviewed by a person. Each function declares what it touches, and if it does anything else it does not compile. It is experimental, and you can [try it in your browser](https://freemem.github.io/pacto/).
 - [PactoCode](https://github.com/FreeMEM/pactocode): understand a program without reading its code. It shows the pieces on a map, what breaks if you change one, and what is waiting for your decision.
+- [Chipnotik](https://github.com/FreeMEM/chipnotik): a player for the music of 8 and 16-bit computers: Amiga, Commodore 64, Spectrum, Atari ST, MSX and more. Written in Pacto, sound chips included. For Linux.
 
 ### For the Amiga
 
