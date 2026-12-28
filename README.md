@@ -30,7 +30,7 @@ Casi todo está escrito en Dash, un lenguaje que me hice yo.
 
 ## Para las parties
 
-En 1998 monté la RadyKal Party en Granada y todavía no se me ha pasado. Echo una mano en la Posadas Party y en la Capacitor Party, y de ahí salió [DPMS](https://github.com/FreeMEM/DPMS) [![Estrellas de DPMS](https://img.shields.io/github/stars/FreeMEM/DPMS?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/DPMS), un programa para llevar las compos, las votaciones y la presentación en directo.
+En 1998 monté la RadyKal Party en Granada y todavía no se me ha pasado. Hay tres vídeos en YouTube: [la primera parte](https://www.youtube.com/watch?v=p66lT8mlqkk), [la segunda](https://www.youtube.com/watch?v=A3jAjhgOorI) y [el viaje de Tromax](https://www.youtube.com/watch?v=4ILiIh-O4Vk). Echo una mano en la Posadas Party y en la Capacitor Party, y de ahí salió [DPMS](https://github.com/FreeMEM/DPMS) [![Estrellas de DPMS](https://img.shields.io/github/stars/FreeMEM/DPMS?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/DPMS), un programa para llevar las compos, las votaciones y la presentación en directo.
 
 De todo esto escribo en [freemem.space](https://freemem.space).
 
@@ -59,6 +59,6 @@ Almost all of it is written in Dash, a language I made myself.
 
 ### For demoparties
 
-In 1998 I put on the RadyKal Party in Granada, and I still haven't got over it. I lend a hand at Posadas Party and Capacitor Party, and out of that came [DPMS](https://github.com/FreeMEM/DPMS) [![DPMS stars](https://img.shields.io/github/stars/FreeMEM/DPMS?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/DPMS), a program to run the compos, the voting and the live show.
+In 1998 I put on the RadyKal Party in Granada, and I still haven't got over it. There are three videos on YouTube: [part one](https://www.youtube.com/watch?v=p66lT8mlqkk), [part two](https://www.youtube.com/watch?v=A3jAjhgOorI) and [Tromax's trip there](https://www.youtube.com/watch?v=4ILiIh-O4Vk). I lend a hand at Posadas Party and Capacitor Party, and out of that came [DPMS](https://github.com/FreeMEM/DPMS) [![DPMS stars](https://img.shields.io/github/stars/FreeMEM/DPMS?style=flat&label=%E2%98%85&color=555)](https://github.com/FreeMEM/DPMS), a program to run the compos, the voting and the live show.
 
 I write about all this at [freemem.space](https://freemem.space), in Spanish.
